@@ -70,6 +70,136 @@
    }
   },
   {
+   "oznaka": "gradec-2",
+   "naslov": {
+    "en": "Graz — Day 2",
+    "sl": "Gradec — 2. dan"
+   },
+   "kraj": {
+    "en": "Graz, Austria",
+    "sl": "Gradec, Avstrija"
+   },
+   "datum": "2026-12-05",
+   "datum_do": null,
+   "trajanje": 614.417,
+   "sirina": 1920,
+   "visina": 1080,
+   "posnetkov": 85,
+   "poglavja": [
+    [
+     0.0,
+     "Uvod"
+    ],
+    [
+     19.7,
+     "Hotel"
+    ],
+    [
+     77.4,
+     "Gradec"
+    ],
+    [
+     162.4,
+     "Schlossberg"
+    ],
+    [
+     196.0,
+     "Uhrturm"
+    ],
+    [
+     217.1,
+     "Božični sejem"
+    ],
+    [
+     240.4,
+     "Murinsel"
+    ],
+    [
+     250.9,
+     "Kunsthaus"
+    ],
+    [
+     284.7,
+     "Pot v Celovec"
+    ],
+    [
+     305.5,
+     "Celovec"
+    ],
+    [
+     398.4,
+     "Božični sejem v Celovcu"
+    ],
+    [
+     452.5,
+     "Neuer Platz"
+    ],
+    [
+     591.0,
+     "Hotel"
+    ]
+   ],
+   "jezik": "sl",
+   "youtube": null,
+   "objavljen": true,
+   "glasba": [
+    {
+     "naslov": "We Wish You a Merry Christmas",
+     "avtor": "Kevin MacLeod",
+     "avtor_url": "https://incompetech.com",
+     "vir": "incompetech.com",
+     "vir_url": "https://incompetech.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "naslov": "Nouvelle Noel",
+     "avtor": "Kevin MacLeod",
+     "avtor_url": "https://incompetech.com",
+     "vir": "incompetech.com",
+     "vir_url": "https://incompetech.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "naslov": "March of The Elves",
+     "avtor": "Shane Ivers",
+     "avtor_url": "https://www.silvermansound.com",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "naslov": "Merry Christmas and Happy New Year",
+     "avtor": "FSM Team",
+     "avtor_url": "https://www.free-stock-music.com",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "naslov": "First Snow",
+     "avtor": "Scott Buckley",
+     "avtor_url": "https://soundcloud.com/scottbuckley",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "naslov": "Yuletide",
+     "avtor": "The Piano Says",
+     "avtor_url": "https://soundcloud.com/thepianosays",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    }
+   ]
+  },
+  {
    "oznaka": "gradec-1",
    "naslov": {
     "en": "Graz — Day 1",

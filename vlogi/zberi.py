@@ -108,6 +108,23 @@ GRADEC_GLASBA = [
                      ("Christmas Snow", "Alex-Productions", "https://onsound.eu/"),
                      ("Snowfall", "Punch Deck", "https://soundcloud.com/punch-deck"))]
 
+# Music of Graz day 2: two tracks from incompetech.com and four from free-stock-music.com;
+# LICENCA-IN-PRIPIS.md in ~/Video/_glasba.
+GRADEC_2_GLASBA = [
+    dict(naslov=n, avtor="Kevin MacLeod", avtor_url="https://incompetech.com",
+         vir="incompetech.com", vir_url="https://incompetech.com", licenca="CC BY 4.0",
+         licenca_url="https://creativecommons.org/licenses/by/4.0/")
+    for n in ("We Wish You a Merry Christmas", "Nouvelle Noel")
+] + [dict(naslov=n, avtor=a, avtor_url=u, vir="free-stock-music.com",
+          vir_url="https://www.free-stock-music.com", licenca=f"CC BY {r}",
+          licenca_url=("https://creativecommons.org/licenses/by/4.0/" if r == "4.0" else
+                       "https://creativecommons.org/licenses/by/3.0/deed.en_US"))
+     for n, a, u, r in (
+         ("March of The Elves", "Shane Ivers", "https://www.silvermansound.com", "4.0"),
+         ("Merry Christmas and Happy New Year", "FSM Team", "https://www.free-stock-music.com", "4.0"),
+         ("First Snow", "Scott Buckley", "https://soundcloud.com/scottbuckley", "4.0"),
+         ("Yuletide", "The Piano Says", "https://soundcloud.com/thepianosays", "3.0"))]
+
 VLOGI = [
     dict(oznaka="potovanja-recap", izvor="Potovanja recap/potovanja-recap-v4.mp4", projekt=None,
          naslov=dict(en="Every Trip So Far", sl="Vsa potovanja doslej"),
@@ -120,6 +137,17 @@ VLOGI = [
          glasba=dict(naslov="Fear", avtor="MAITTRE", avtor_url="https://www.youtube.com/c/maittreofficial",
                      vir="free-stock-music.com", vir_url="https://www.free-stock-music.com",
                      licenca="CC BY 3.0", licenca_url="https://creativecommons.org/licenses/by/3.0/deed.en_US")),
+    # Graz day 2 (5 Dec 2026, morning in Graz, drive to Klagenfurt): edited in Wayfare Studio,
+    # on the site from R2 only (no YouTube). Cover: a frame of the film until Vid sends his own.
+    dict(oznaka="gradec-2", izvor="Gradec day 2/_izris/Gradec day 2.mp4", projekt="Gradec day 2",
+         naslov=dict(en="Graz — Day 2", sl="Gradec — 2. dan"),
+         kraj=dict(en="Graz, Austria", sl="Gradec, Avstrija"),
+         datum=("2026-12-05", None), naslovna="~/Video/Gradec day 2/naslovnica.webp", objavljen=True,
+         poglavja=[[0.0, "Uvod"], [19.7, "Hotel"], [77.4, "Gradec"], [162.4, "Schlossberg"],
+                   [196.0, "Uhrturm"], [217.1, "Božični sejem"], [240.4, "Murinsel"],
+                   [250.9, "Kunsthaus"], [284.7, "Pot v Celovec"], [305.5, "Celovec"],
+                   [398.4, "Božični sejem v Celovcu"], [452.5, "Neuer Platz"], [591.0, "Hotel"]],
+         glasba=GRADEC_2_GLASBA),
     # Graz day 1 (4 Dec 2026, Ljubljana to Graz, Christmas market): edited in Wayfare Studio,
     # on the site from R2 only (no YouTube). Cover: a frame of the film until Vid sends his own.
     dict(oznaka="gradec-1", izvor="Gradec day 1/_izris/Gradec day 1.mp4", projekt="Gradec day 1",
