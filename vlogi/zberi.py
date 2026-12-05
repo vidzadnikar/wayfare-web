@@ -93,6 +93,21 @@ DUNAJ_3_GLASBA = [
          licenca_url="https://creativecommons.org/licenses/by/3.0/deed.en_US"),
 ]
 
+# Music of Graz day 1: Deck the Halls B (incompetech.com, CC BY 4.0) and five tracks from
+# free-stock-music.com (CC BY 3.0); LICENCA-IN-PRIPIS.md in ~/Video/_glasba.
+GRADEC_GLASBA = [
+    dict(naslov="Deck the Halls B", avtor="Kevin MacLeod", avtor_url="https://incompetech.com",
+         vir="incompetech.com", vir_url="https://incompetech.com", licenca="CC BY 4.0",
+         licenca_url="https://creativecommons.org/licenses/by/4.0/"),
+] + [dict(naslov=n, avtor=a, avtor_url=u, vir="free-stock-music.com",
+          vir_url="https://www.free-stock-music.com", licenca="CC BY 3.0",
+          licenca_url="https://creativecommons.org/licenses/by/3.0/deed.en_US")
+     for n, a, u in (("Cozy Town", "Qlowdy", "https://soundcloud.com/qlowdymusic"),
+                     ("Christmas Is Coming", "Alex-Productions", "https://onsound.eu/"),
+                     ("Christmas Mood", "Alex-Productions", "https://onsound.eu/"),
+                     ("Christmas Snow", "Alex-Productions", "https://onsound.eu/"),
+                     ("Snowfall", "Punch Deck", "https://soundcloud.com/punch-deck"))]
+
 VLOGI = [
     dict(oznaka="potovanja-recap", izvor="Potovanja recap/potovanja-recap-v4.mp4", projekt=None,
          naslov=dict(en="Every Trip So Far", sl="Vsa potovanja doslej"),
@@ -105,6 +120,13 @@ VLOGI = [
          glasba=dict(naslov="Fear", avtor="MAITTRE", avtor_url="https://www.youtube.com/c/maittreofficial",
                      vir="free-stock-music.com", vir_url="https://www.free-stock-music.com",
                      licenca="CC BY 3.0", licenca_url="https://creativecommons.org/licenses/by/3.0/deed.en_US")),
+    # Graz day 1 (4 Dec 2026, Ljubljana to Graz, Christmas market): edited in Wayfare Studio,
+    # on the site from R2 only (no YouTube). Cover: a frame of the film until Vid sends his own.
+    dict(oznaka="gradec-1", izvor="Gradec day 1/_izris/Gradec day 1.mp4", projekt="Gradec day 1",
+         naslov=dict(en="Graz — Day 1", sl="Gradec — 1. dan"),
+         kraj=dict(en="Graz, Austria", sl="Gradec, Avstrija"),
+         datum=("2026-12-04", None), naslovna="~/Video/Gradec day 1/naslovnica.webp", objavljen=True,
+         glasba=GRADEC_GLASBA),
     # Vienna day 3 (22 Nov 2026, last day of the trip): edited in Wayfare Studio, on the site
     # from R2 only (no YouTube). Cover: thumbnail in the style of days 1 and 2 (Vid and Lara's
     # selfie, photo 045, in front of Schönbrunn), made with Qwen Image 3 Edit.
@@ -283,6 +305,7 @@ KRAJI = {
     "Rifnik, Slovenia":  dict(lon=15.42,  lat=46.22,  stran="spodaj"),
     "Budapest, Hungary": dict(lon=19.04,  lat=47.498),
     "Vienna, Austria":   dict(lon=16.373, lat=48.208, stran="levo"),
+    "Graz, Austria":     dict(lon=15.439, lat=47.071),
     "Malta":             dict(lon=14.51,  lat=35.9),
     "Rome, Italy":       dict(lon=12.496, lat=41.903),
     # Valencia (April 2024) has no vlog of its own, only photos in the recap of all

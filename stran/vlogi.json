@@ -70,6 +70,160 @@
    }
   },
   {
+   "oznaka": "gradec-1",
+   "naslov": {
+    "en": "Graz — Day 1",
+    "sl": "Gradec — 1. dan"
+   },
+   "kraj": {
+    "en": "Graz, Austria",
+    "sl": "Gradec, Avstrija"
+   },
+   "datum": "2026-12-04",
+   "datum_do": null,
+   "trajanje": 447.735,
+   "sirina": 1920,
+   "visina": 1080,
+   "posnetkov": 65,
+   "poglavja": [
+    [
+     0.0,
+     "Uvod"
+    ],
+    [
+     10.7,
+     "Day 1"
+    ],
+    [
+     27.2,
+     "Maša"
+    ],
+    [
+     55.3,
+     "Maša"
+    ],
+    [
+     70.9,
+     "Lara"
+    ],
+    [
+     88.0,
+     "Lara"
+    ],
+    [
+     102.4,
+     "Vid"
+    ],
+    [
+     113.6,
+     "Lara"
+    ],
+    [
+     124.6,
+     "Lara"
+    ],
+    [
+     151.8,
+     "Lara"
+    ],
+    [
+     183.2,
+     "Večer"
+    ],
+    [
+     195.7,
+     "Gradec"
+    ],
+    [
+     230.9,
+     "Hotel"
+    ],
+    [
+     327.0,
+     "Božični sejem"
+    ],
+    [
+     343.6,
+     "Noč"
+    ],
+    [
+     356.2,
+     "Hauptplatz"
+    ],
+    [
+     367.9,
+     "Herrengasse"
+    ],
+    [
+     412.0,
+     "Noč"
+    ],
+    [
+     423.1,
+     "Hotel"
+    ]
+   ],
+   "jezik": "sl",
+   "youtube": null,
+   "objavljen": true,
+   "glasba": [
+    {
+     "naslov": "Deck the Halls B",
+     "avtor": "Kevin MacLeod",
+     "avtor_url": "https://incompetech.com",
+     "vir": "incompetech.com",
+     "vir_url": "https://incompetech.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "naslov": "Cozy Town",
+     "avtor": "Qlowdy",
+     "avtor_url": "https://soundcloud.com/qlowdymusic",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    },
+    {
+     "naslov": "Christmas Is Coming",
+     "avtor": "Alex-Productions",
+     "avtor_url": "https://onsound.eu/",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    },
+    {
+     "naslov": "Christmas Mood",
+     "avtor": "Alex-Productions",
+     "avtor_url": "https://onsound.eu/",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    },
+    {
+     "naslov": "Christmas Snow",
+     "avtor": "Alex-Productions",
+     "avtor_url": "https://onsound.eu/",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    },
+    {
+     "naslov": "Snowfall",
+     "avtor": "Punch Deck",
+     "avtor_url": "https://soundcloud.com/punch-deck",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    }
+   ]
+  },
+  {
    "oznaka": "dunaj-3",
    "naslov": {
     "en": "Vienna — Day 3",
@@ -1554,6 +1708,11 @@
    "lon": 16.373,
    "lat": 48.208,
    "stran": "levo"
+  },
+  {
+   "kljuc": "Graz, Austria",
+   "lon": 15.439,
+   "lat": 47.071
   },
   {
    "kljuc": "Malta",
