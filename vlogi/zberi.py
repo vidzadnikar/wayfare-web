@@ -159,7 +159,7 @@ VLOGI = [
     dict(oznaka="gradec-3", izvor="Gradec day 3/_izris/Gradec day 3.mp4", projekt="Gradec day 3",
          naslov=dict(en="Graz — Day 3", sl="Gradec — 3. dan"),
          kraj=dict(en="Graz, Austria", sl="Gradec, Avstrija"),
-         datum=("2026-12-06", None), naslovna=200.0, objavljen=True,
+         datum=("2026-12-06", None), naslovna="~/Video/Gradec day 3/naslovnica.webp", objavljen=True,
          poglavja=[[0.0, "Uvod"], [11.4, "Savna"], [65.8, "Hotel"], [119.0, "Celovec"],
                    [176.2, "Velden"], [262.5, "Karavanke"], [290.4, "Ljubljana"],
                    [322.8, "Recap 2026"], [334.8, "Lara"], [410.1, "Maša"], [499.7, "Vid"],
