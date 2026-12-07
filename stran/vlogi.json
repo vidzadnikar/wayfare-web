@@ -70,6 +70,145 @@
    }
   },
   {
+   "oznaka": "gradec-3",
+   "naslov": {
+    "en": "Graz — Day 3",
+    "sl": "Gradec — 3. dan"
+   },
+   "kraj": {
+    "en": "Graz, Austria",
+    "sl": "Gradec, Avstrija"
+   },
+   "datum": "2026-12-06",
+   "datum_do": null,
+   "trajanje": 620.633,
+   "sirina": 1920,
+   "visina": 1080,
+   "posnetkov": 83,
+   "poglavja": [
+    [
+     0.0,
+     "Uvod"
+    ],
+    [
+     11.4,
+     "Savna"
+    ],
+    [
+     65.8,
+     "Hotel"
+    ],
+    [
+     119.0,
+     "Celovec"
+    ],
+    [
+     176.2,
+     "Velden"
+    ],
+    [
+     262.5,
+     "Karavanke"
+    ],
+    [
+     290.4,
+     "Ljubljana"
+    ],
+    [
+     322.8,
+     "Recap 2026"
+    ],
+    [
+     334.8,
+     "Lara"
+    ],
+    [
+     410.1,
+     "Maša"
+    ],
+    [
+     499.7,
+     "Vid"
+    ],
+    [
+     563.8,
+     "Miha"
+    ],
+    [
+     581.0,
+     "Se vidimo naslednje leto"
+    ]
+   ],
+   "jezik": "sl",
+   "youtube": null,
+   "objavljen": true,
+   "glasba": [
+    {
+     "naslov": "March of The Elves",
+     "avtor": "Shane Ivers",
+     "avtor_url": "https://www.silvermansound.com",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "naslov": "Cozy Town",
+     "avtor": "Qlowdy",
+     "avtor_url": "https://soundcloud.com/qlowdymusic",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    },
+    {
+     "naslov": "Christmas Is Coming",
+     "avtor": "Alex-Productions",
+     "avtor_url": "https://onsound.eu/",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    },
+    {
+     "naslov": "Christmas Snow",
+     "avtor": "Alex-Productions",
+     "avtor_url": "https://onsound.eu/",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    },
+    {
+     "naslov": "Snowfall",
+     "avtor": "Punch Deck",
+     "avtor_url": "https://soundcloud.com/punch-deck",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 3.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/3.0/deed.en_US"
+    },
+    {
+     "naslov": "First Snow",
+     "avtor": "Scott Buckley",
+     "avtor_url": "https://soundcloud.com/scottbuckley",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "naslov": "Wanderlust",
+     "avtor": "Scott Buckley",
+     "avtor_url": "https://soundcloud.com/scottbuckley",
+     "vir": "free-stock-music.com",
+     "vir_url": "https://www.free-stock-music.com",
+     "licenca": "CC BY 4.0",
+     "licenca_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
    "oznaka": "gradec-2",
    "naslov": {
     "en": "Graz — Day 2",
