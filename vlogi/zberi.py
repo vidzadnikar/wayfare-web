@@ -153,6 +153,18 @@ VLOGI = [
          glasba=dict(naslov="Fear", avtor="MAITTRE", avtor_url="https://www.youtube.com/c/maittreofficial",
                      vir="free-stock-music.com", vir_url="https://www.free-stock-music.com",
                      licenca="CC BY 3.0", licenca_url="https://creativecommons.org/licenses/by/3.0/deed.en_US")),
+    # Colmar (10-13 Dec 2026, Alsace Christmas markets, home via Lake Constance and Salzburg):
+    # one film for all four days, edited in Wayfare Studio, on the site from R2 only (no
+    # YouTube). Cover: Vid's own. No music credit: the songs are not Creative Commons.
+    dict(oznaka="colmar", izvor="Francija/_izris/Francija.mp4", projekt="Francija",
+         naslov=dict(en="Colmar — 4 Days in 1 Vlog", sl="Colmar — 4 dnevi v enem vlogu"),
+         kraj=dict(en="Colmar, France", sl="Colmar, Francija"),
+         datum=("2026-12-10", "2026-12-13"), naslovna="~/Video/Francija/naslovnica.webp", objavljen=True,
+         poglavja=[[0.0, "Uvod"], [27.2, "1. dan"], [86.2, "Bad Krozingen"], [215.7, "Božični sejem"],
+                   [308.6, "2. dan"], [355.2, "Eguisheim"], [422.9, "Colmar"],
+                   [559.4, "Colmar zvečer"], [609.2, "3. dan"], [758.5, "Riquewihr"],
+                   [825.5, "Ribeauvillé"], [926.5, "Freiburg"], [959.5, "4. dan"],
+                   [1082.9, "Bodensko jezero"], [1116.7, "Hangar-7"]]),
     # Graz day 3 (6 Dec 2026, Klagenfurt, Velden, drive home, recap of 2026): edited in Wayfare
     # Studio, on the site from R2 only (no YouTube). Cover: a frame of the film until Vid
     # sends his own.
@@ -362,6 +374,7 @@ KRAJI = {
     "Budapest, Hungary": dict(lon=19.04,  lat=47.498),
     "Vienna, Austria":   dict(lon=16.373, lat=48.208, stran="levo"),
     "Graz, Austria":     dict(lon=15.439, lat=47.071),
+    "Colmar, France":    dict(lon=7.358,  lat=48.079),
     "Malta":             dict(lon=14.51,  lat=35.9),
     "Rome, Italy":       dict(lon=12.496, lat=41.903),
     # Valencia (April 2024) has no vlog of its own, only photos in the recap of all

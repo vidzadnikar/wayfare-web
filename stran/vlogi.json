@@ -70,6 +70,88 @@
    }
   },
   {
+   "oznaka": "colmar",
+   "naslov": {
+    "en": "Colmar — 4 Days in 1 Vlog",
+    "sl": "Colmar — 4 dnevi v enem vlogu"
+   },
+   "kraj": {
+    "en": "Colmar, France",
+    "sl": "Colmar, Francija"
+   },
+   "datum": "2026-12-10",
+   "datum_do": "2026-12-13",
+   "trajanje": 1174.108,
+   "sirina": 1920,
+   "visina": 1080,
+   "posnetkov": 110,
+   "poglavja": [
+    [
+     0.0,
+     "Uvod"
+    ],
+    [
+     27.2,
+     "1. dan"
+    ],
+    [
+     86.2,
+     "Bad Krozingen"
+    ],
+    [
+     215.7,
+     "Božični sejem"
+    ],
+    [
+     308.6,
+     "2. dan"
+    ],
+    [
+     355.2,
+     "Eguisheim"
+    ],
+    [
+     422.9,
+     "Colmar"
+    ],
+    [
+     559.4,
+     "Colmar zvečer"
+    ],
+    [
+     609.2,
+     "3. dan"
+    ],
+    [
+     758.5,
+     "Riquewihr"
+    ],
+    [
+     825.5,
+     "Ribeauvillé"
+    ],
+    [
+     926.5,
+     "Freiburg"
+    ],
+    [
+     959.5,
+     "4. dan"
+    ],
+    [
+     1082.9,
+     "Bodensko jezero"
+    ],
+    [
+     1116.7,
+     "Hangar-7"
+    ]
+   ],
+   "jezik": "sl",
+   "youtube": null,
+   "objavljen": true
+  },
+  {
    "oznaka": "gradec-3",
    "naslov": {
     "en": "Graz — Day 3",
@@ -1982,6 +2064,11 @@
    "kljuc": "Graz, Austria",
    "lon": 15.439,
    "lat": 47.071
+  },
+  {
+   "kljuc": "Colmar, France",
+   "lon": 7.358,
+   "lat": 48.079
   },
   {
    "kljuc": "Malta",
