@@ -2,6 +2,43 @@
  "opomba": "Izdaje Wayfare Studia za stran Novosti (zgradi.py). Najnovejša na vrhu. Izdaja z \"objavljeno\": false je osnutek in je na strani ni; ob izdaji nastavi true in datum.",
  "izdaje": [
   {
+   "razlicica": "0.3.0",
+   "objavljeno": true,
+   "datum": "2026-12-23",
+   "sl": {
+    "uvod": "Film si zdaj lahko ogledaš čez cel zaslon še pred izvozom, dodanih pa je veliko novih orodij za kadre in napise.",
+    "spremembe": [
+     "Ogled čez cel zaslon dela pred izvozom. V oknu na Macu po nekaj poskusih ni več črn.",
+     "12 novih prehodov z iskanjem, priljubljenimi in nedavnimi.",
+     "16 animacij napisov za vstop, izhod in čas, ko napis stoji, ter napisi, ki se tipkajo črko za črko.",
+     "Zamrzni sličico (tipka Z), predvajaj kader nazaj, 6 krivulj hitrosti, animacije kadra, zrcaljenje in zasuk.",
+     "11 videzov, tvoje datoteke LUT (.cube) in učinki slike.",
+     "Pokončni izvoz 9:16 brez črnih pasov.",
+     "Plošča s pomočnikom dela tudi z Gemini, OpenAI ali modelom na tvojem računalniku.",
+     "3D sprehod, mesto in tabla odhodov se narišejo v studiu, brez Blenderja.",
+     "Vmesnik je mirnejši in preglednejši. Predvajanje ne preskakuje več, aplikacija pa miruje, ko nič ne delaš.",
+     "Veliko popravkov pri rezanju, hitrosti, zvoku in izvozu. Napisi se med prehodi ne podvajajo več.",
+     "Če gre napis v starejšem projektu čez prehod, aplikacija ta del ob naslednjem izvozu izriše znova."
+    ]
+   },
+   "en": {
+    "uvod": "You can now watch the whole film full screen before you export it, and there are many new tools for editing shots and captions.",
+    "spremembe": [
+     "Full-screen preview works before export. In the Mac window it used to turn black after a few tries.",
+     "12 new transitions, with search, favourites and recently used.",
+     "16 caption animations for entrance, exit and while the caption is on screen, plus captions that type themselves letter by letter.",
+     "Freeze a frame (key Z), play a shot backwards, 6 speed curves, shot animations, mirror and rotate.",
+     "11 looks, your own .cube LUT files and picture effects.",
+     "Vertical 9:16 export without black bars.",
+     "The assistant panel also works with Gemini, OpenAI or a model on your own computer.",
+     "The 3D walk, the city and the departure board are drawn in the studio, without Blender.",
+     "A calmer, clearer interface. Playback no longer skips, and the app rests when you do nothing.",
+     "Many fixes in cutting, speed, sound and export. Captions no longer double during transitions.",
+     "If a caption in an older project runs across a transition, the app renders that part again at the next export."
+    ]
+   }
+  },
+  {
    "razlicica": "0.2.0",
    "objavljeno": true,
    "datum": "2026-10-18",

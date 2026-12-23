@@ -2,7 +2,7 @@
 #
 #   irm https://wayfarestudio.pages.dev/install.ps1 | iex
 #
-# What it does: downloads the Wayfare Studio 0.2.0 installer for 64-bit
+# What it does: downloads the Wayfare Studio 0.3.0 installer for 64-bit
 # Windows from the project's GitHub release, checks its SHA-256 checksum,
 # installs it for the current user (no administrator rights) and opens it.
 # The installer runs without questions; its licence is in the install folder
@@ -24,10 +24,10 @@
   # Brez tega je prenos v PowerShell 5.1 zelo pocasen (risanje napredka).
   $ProgressPreference = 'SilentlyContinue'
 
-  $Razlicica = '0.2.0'
-  $Url = 'https://github.com/vidzadnikar/wayfare-web/releases/download/v0.2.0/Wayfare-Studio-Setup-0.2.0.exe'
-  $Sha256 = 'a7e770a3486e1a9efebd3a0ba838b5714fb621f940980f800633bf6a16babdc3'
-  $Velikost = '317 MB'
+  $Razlicica = '0.3.0'
+  $Url = 'https://github.com/vidzadnikar/wayfare-web/releases/download/v0.3.0/Wayfare-Studio-Setup-0.3.0.exe'
+  $Sha256 = '203ef557182c836218375b0ef84d13367a15976c038280a33fce513c20cbd02c'
+  $Velikost = '343 MB'
   $Stran = 'https://wayfarestudio.pages.dev'
   $AppId = '{7C1E3D8A-6B2F-4C7E-9E1B-2D5F8A3C4B61}_is1'
 

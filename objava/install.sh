@@ -3,7 +3,7 @@
 #
 #   curl -fsSL https://wayfarestudio.pages.dev/install.sh | bash
 #
-# What it does: downloads Wayfare Studio 0.2.0 for Macs with Apple
+# What it does: downloads Wayfare Studio 0.3.0 for Macs with Apple
 # silicon from the project's GitHub release, checks its SHA-256 checksum,
 # copies the app into Applications and opens it.
 #
@@ -17,10 +17,10 @@
 
 set -euo pipefail
 
-RAZLICICA="0.2.0"
-URL="https://github.com/vidzadnikar/wayfare-web/releases/download/v0.2.0/Wayfare-Studio-0.2.0.dmg"
-SHA256="8c75991e843c5e22e5680281bab014d621b64c4d2924b3463ed78b282f20f7b4"
-VELIKOST="440 MB"
+RAZLICICA="0.3.0"
+URL="https://github.com/vidzadnikar/wayfare-web/releases/download/v0.3.0/Wayfare-Studio-0.3.0.dmg"
+SHA256="9dfef0b1df4803d391e3eeb8136eaa5ea51ebb97cfa7c32aa2197d0d206c07eb"
+VELIKOST="464 MB"
 APP="Wayfare Studio.app"
 STRAN="https://wayfarestudio.pages.dev"
 
